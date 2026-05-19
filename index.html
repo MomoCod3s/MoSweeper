@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minesweeper</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+    <script type="module" src="/src/ui/app.ts"></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="game-header" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">Minesweeper</p>
+          <h1 id="page-title">Board Builder</h1>
+        </div>
+
+        <label class="difficulty-picker">
+          <span>Difficulty</span>
+          <select id="difficulty-select" aria-label="Select difficulty">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="status-bar" aria-live="polite">
+        <div>
+          <span class="status-label">Rows</span>
+          <strong id="rows-count">0</strong>
+        </div>
+        <div>
+          <span class="status-label">Columns</span>
+          <strong id="cols-count">0</strong>
+        </div>
+        <div>
+          <span class="status-label">Mines</span>
+          <strong id="mines-count">0</strong>
+        </div>
+      </section>
+
+      <section class="board-wrap" aria-label="Minesweeper board">
+        <div id="board" class="board"></div>
+      </section>
+    </main>
+  </body>
+</html>
